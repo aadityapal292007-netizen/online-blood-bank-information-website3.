@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🩸 Online Blood Bank</h1>
+<button id="menu-btn">☰</button>
+
+<nav id="nav">
+<a href="#home">Home</a>
+<a href="#a-b-groups">A & B Groups</a>
+<a href="#ab-o-groups">AB & O Groups</a>
+<a href="#rare-blood">Rare Blood</a>
+<a href="#whatsapp">Emergency Groups</a>
+</nav>
+</header>
+
+<main>
+
+<section class="page" id="page-home" hidden>
+<div class="hero">
+<h2>Donate Blood, Save Lives</h2>
+<p>One donation can help save up to three lives. Learn about the eight main blood groups, find out who can donate to whom, and join emergency blood request groups.</p>
+</div>
+
+<h2>Blood Compatibility Checker</h2>
+
+<select id="group-select">
+<option value="">-- Select blood group --</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>AB+</option><option>AB-</option>
+<option>O+</option><option>O-</option>
+</select>
+
+<button class="btn" id="check-btn">Check</button>
+<p id="result"></p>
+</section>
+
+<section class="page" id="page-a-b-groups" hidden>
+<h2>Blood Groups A and B</h2>
+
+<div class="grid">
+<div class="card">
+<h3>A Positive (A+)</h3>
+<ul>
+<li>Has A antigen and Rh factor</li>
+<li>Can donate to: A+, AB+</li>
+<li>Can receive from: A+, A-, O+, O-</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>A Negative (A-)</h3>
+<ul>
+<li>Has A antigen, no Rh factor</li>
+<li>Can donate to: A+, A-, AB+, AB-</li>
+<li>Can receive from: A-, O-</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>B Positive (B+)</h3>
+<ul>
+<li>Has B antigen and Rh factor</li>
+<li>Can donate to: B+, AB+</li>
+<li>Can receive from: B+, B-, O+, O-</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>B Negative (B-)</h3>
+<ul>
+<li>Has B antigen, no Rh factor</li>
+<li>Can donate to: B+, B-, AB+, AB-</li>
+<li>Can receive from: B-, O-</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="page" id="page-ab-o-groups" hidden>
+<h2>Blood Groups AB and O</h2>
+
+<div class="grid">
+<div class="card">
+<h3>AB Positive (AB+)</h3>
+<ul>
+<li>Has A, B antigens and Rh factor</li>
+<li>Universal recipient</li>
+<li>Can donate to: AB+ only</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>AB Negative (AB-)</h3>
+<ul>
+<li>Has A, B antigens, no Rh factor</li>
+<li>Can donate to: AB+, AB-</li>
+<li>Can receive from: A-, B-, AB-, O-</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>O Positive (O+)</h3>
+<ul>
+<li>No A or B antigen, has Rh factor</li>
+<li>Can donate to: O+, A+, B+, AB+</li>
+<li>Can receive from: O+, O-</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>O Negative (O-)</h3>
+<ul>
+<li>No A, B antigen and no Rh factor</li>
+<li>Universal donor</li>
+<li>Can receive from: O- only</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="page" id="page-rare-blood" hidden>
+<h2>Rare Blood Groups</h2>
+
+<p>A blood group is called rare when very few people in a population have it.</p>
+
+<div class="grid">
+<div class="card rare">
+<h3>AB Negative</h3>
+<ul>
+<li>One of the least common groups</li>
+<li>Needs negative blood donors</li>
+</ul>
+</div>
+
+<div class="card rare">
+<h3>Bombay Blood Group (hh)</h3>
+<ul>
+<li>Lacks the H antigen</li>
+<li>Can receive blood only from another Bombay donor</li>
+<li>First found in Mumbai in 1952</li>
+</ul>
+</div>
+
+<div class="card rare">
+<h3>Rh-null (Golden Blood)</h3>
+<ul>
+<li>Has no Rh antigens</li>
+<li>Fewer than 50 people known worldwide</li>
+<li>Can receive blood only from another Rh-null donor</li>
+</ul>
+</div>
+
+<div class="card rare">
+<h3>Other Negative Groups</h3>
+<ul>
+<li>B- and A- are uncommon in many populations</li>
+<li>Regular donors are needed</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="page" id="page-whatsapp" hidden>
+<h2>Emergency Blood Request WhatsApp Groups</h2>
+
+<p>Join these groups to ask for blood in an emergency.</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Gwalior Blood Donors</h3>
+<p>Emergency requests for Gwalior city.</p>
+<a class="btn" href="https://chat.whatsapp.com/YOUR_GROUP_LINK_1">Join on WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Madhya Pradesh Blood Help</h3>
+<p>State-wide blood requests.</p>
+<a class="btn" href="https://chat.whatsapp.com/YOUR_GROUP_LINK_2">Join on WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Rare Blood Donors Network</h3>
+<p>For rare and negative groups.</p>
+<a class="btn" href="https://chat.whatsapp.com/YOUR_GROUP_LINK_3">Join on WhatsApp</a>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 Online Blood Bank Information Website | Web Technology Lab Project
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
